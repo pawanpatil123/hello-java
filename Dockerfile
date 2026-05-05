@@ -1,6 +1,5 @@
-FROM eclipse-temurin:21-jre-alpine
+FROM eclipse-temurin:21-jdk-alpine
 WORKDIR /app
 COPY . .
-RUN javac hello.java
-CMD ["java","Hello"]
-
+RUN javac Hello.java
+CMD ["java", "Hello"]
